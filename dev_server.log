@@ -1,0 +1,33 @@
+
+> temp-app@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.10 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+✓ Ready in 558ms
+
+○ Compiling / ...
+ GET / 200 in 5.2s (next.js: 4.6s, application-code: 620ms)
+[browser] GSAP target .hero-anim-element not found. https://gsap.com (src/components/HomeGSAPHandler.tsx:15:10)
+[browser] GSAP target  not found. https://gsap.com (src/components/HomeGSAPHandler.tsx:15:10)
+[browser] GSAP target .hero-anim-element not found. https://gsap.com (src/components/HomeGSAPHandler.tsx:15:10)
+[browser] GSAP target  not found. https://gsap.com (src/components/HomeGSAPHandler.tsx:15:10)
+[browser] GSAP target  not found. https://gsap.com
+[browser] GSAP target  not found. https://gsap.com
+ GET / 200 in 126ms (next.js: 5ms, application-code: 121ms)
+[browser] GSAP target .hero-anim-element not found. https://gsap.com (src/components/HomeGSAPHandler.tsx:15:10)
+[browser] GSAP target  not found. https://gsap.com (src/components/HomeGSAPHandler.tsx:15:10)
+[browser] GSAP target .hero-anim-element not found. https://gsap.com (src/components/HomeGSAPHandler.tsx:15:10)
+[browser] GSAP target  not found. https://gsap.com (src/components/HomeGSAPHandler.tsx:15:10)
+[browser] GSAP target  not found. https://gsap.com
+[browser] GSAP target  not found. https://gsap.com
+ GET /programs 200 in 809ms (next.js: 766ms, application-code: 43ms)
+[browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+ GET /about 200 in 704ms (next.js: 644ms, application-code: 60ms)
+ GET /contact 200 in 635ms (next.js: 587ms, application-code: 49ms)
+Please define the MONGODB_URI environment variable inside your configuration. Continuing with in-memory singleton fallback.
+MongoDB connection omitted (No MONGODB_URI configured). Skipping database persist.
+Nodemailer configurations are omitted (SMTP_USER & SMTP_PASS not set). Skipping secure email transmission.
+ POST /api/admission 200 in 1349ms (next.js: 1324ms, application-code: 26ms)
+✓ Compiled in 93ms
